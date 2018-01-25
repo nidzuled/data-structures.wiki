@@ -30,5 +30,5 @@
 
 `User.prototype.getEmailAddress = function(){`
 
-    `return this.firstName + this.lastName + this.emailDomain;`
+    return this.firstName + this.lastName + this.emailDomain;
 `}`
