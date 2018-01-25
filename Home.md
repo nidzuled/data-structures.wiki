@@ -40,3 +40,6 @@ There are two types:
 `(node) -> (node) -> (node) -> (node)`
 2. Doubly linked lists - has reference to the node after and before it, or next and previous nodes.
 `(node) <-> (node) <-> (node) <-> (node)`
+
+The linked list as whole only needs to know about two node `head node` and `tail node`
+Node with 3 properties {value: 7, next: nextNode, prev: prevNode}
