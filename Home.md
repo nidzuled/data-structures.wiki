@@ -1,22 +1,20 @@
-# Constructor Functions and the this Keyword
+# Introduction to Data Structures and Important Concepts
+## Constructor Functions and the this Keyword
 
-`function User(firstName, lastName, age, gender){`
-
-    this.firstName = firstName;
-    this.lastName = lastName;
-    this.age = age;
-    this.gender = gender;
-`}`
+    function User(firstName, lastName, age, gender){
+      this.firstName = firstName;
+      this.lastName = lastName;
+      this.age = age;
+      this.gender = gender;
+    }
 
 `this` - refers to object that is been created by constructor function.
 
-`var user1 = new User('Nik', 'Dimic', 27, 'male')`
+    var user1 = new User('Nik', 'Dimic', 27, 'male')
+    user1;
+    var user200 = new User('Milena', 'Nikolic', 25, 'female')
 
-`user1;`
-
-`var user200 = new User('Milena', 'Nikolic', 25, 'female')`
-
-# The Prototype Object
+## The Prototype Object
 
 `User.prototype.emailDomain = '@gmail.com'`
 
@@ -28,7 +26,17 @@
 
 ### Adding method in prototype 
 
-`User.prototype.getEmailAddress = function(){`
+    User.prototype.getEmailAddress = function(){
 
-    return this.firstName + this.lastName + this.emailDomain;
-`}`
+      return this.firstName + this.lastName + this.emailDomain;
+    }
+# Linked Lists
+
+## What is a Linked List?
+
+List of elements called nodes that are connected together or linked together in single file line.
+There are two types:
+1. Singly linked lists - each node has reference to the node after it or next node.
+`(node) -> (node) -> (node) -> (node)`
+2. Doubly linked lists - has reference to the node after and before it, or next and previous nodes.
+`(node) <-> (node) <-> (node) <-> (node)`
