@@ -1,10 +1,15 @@
 # Constructor Functions and the this Keyword
 
 `function User(firstName, lastName, age, gender){
+
     this.firstName = firstName;
+
     this.lastName = lastName;
+
     this.age = age;
+
     this.gender = gender;
+
 }`
 
 `this` - refers to object that is been created by constructor function.
