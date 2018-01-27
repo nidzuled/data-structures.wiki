@@ -160,3 +160,17 @@ Oposite of `addToHead()` method.
     myLL.addToHead('three');
     myLL.addToTail('four');
     console.log(myLL.search('one'));
+
+## Index Of
+
+    LinkedList.prototype.indexOf = function(value){
+        var index = 0;
+        var indexArr = [];
+        var currentNode = this.head;
+        while(currentNode){
+          if(currentNode.value == value) indexArr.push(index);
+          currentNode = currentNode.next;
+          index++;
+       }
+       return indexArr;
+    };
