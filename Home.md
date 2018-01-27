@@ -91,3 +91,13 @@ If Linked List is empty point head and tail to the new Node. If isnt empty set o
       this.tail = newNode;
     };
 Oposite of `addToHead()` method.
+
+## Testing Add To Tail and Add To Head
+
+    var myLL = new LinkedList();
+
+    myLL.addToTail(10);
+    myLL.addToTail(20);
+    myLL.addToTail(30);
+    myLL.addToHead(100);
+    console.log(myLL.tail.prev.prev.prev);
