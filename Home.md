@@ -135,3 +135,10 @@ Oposite of `addToHead()` method.
   
       return val;
     };
+    var myLL = new LinkedList();
+
+    myLL.addToHead('one');
+    myLL.addToHead('two');
+    myLL.addToHead('three');
+
+    console.log(myLL.removeTail());
