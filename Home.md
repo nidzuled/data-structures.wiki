@@ -181,16 +181,18 @@ Is used to classify how scalable algorithm or function is, and allow us to estim
 What this means is Big O inform us of how the much slower algorithm will run if its input size grows.
 
 ### Examples:
-1) Constant Runtime or in Big O "0 (1)"
-    function log(array){
-      console.log(array[0]);
-      console.log(array[1]);
-    }
 
-    log([1,2,3,4]);
-    log([1,2,3,4,6,7,8,9,10]);
+#### Constant Runtime or in Big O "0 (1)"
 
-2) Linear runtime or in Big O "0 (n)"
+     function log(array){
+       console.log(array[0]);
+       console.log(array[1]);
+     }
+
+     log([1,2,3,4]);
+     log([1,2,3,4,6,7,8,9,10]);
+
+#### Linear runtime or in Big O "0 (n)"
 
     function logAll(array){
       for(var i = 0; i < array.length; i++){
@@ -202,7 +204,7 @@ What this means is Big O inform us of how the much slower algorithm will run if 
     logAll([1,2,3,4]);
     logAll([1,2,3,4,6,7,8,9,10]);
 
-3) Exponential runtime or in Big O "0 (n^2)"
+#### Exponential runtime or in Big O "0 (n^2)"
 
     function addAndLog(array){
       for(var i = 0; i < array.length; i++){
@@ -215,7 +217,7 @@ What this means is Big O inform us of how the much slower algorithm will run if 
     addAndLog(['A', 'B', 'C', 'D']); // 16 pairs logged out
     addAndLog(['A', 'B', 'C', 'D', 'E']); // 25 pairs logged out
 
-4) Logarithmic runtime or in Big O "0 (log n)"
+#### Logarithmic runtime or in Big O "0 (log n)"
 
     function binarySearch(array, key){
       var low = 0;
