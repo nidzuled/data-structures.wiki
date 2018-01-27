@@ -112,7 +112,7 @@ Oposite of `addToHead()` method.
       else this.tail = null;
   
       return val;
-};
+    };
 
     var myLL = new LinkedList();
 
@@ -122,4 +122,4 @@ Oposite of `addToHead()` method.
 
     console.log(myLL);
 
-console.log(myLL.removeHead());
+    console.log(myLL.removeHead());
