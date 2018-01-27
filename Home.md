@@ -142,3 +142,21 @@ Oposite of `addToHead()` method.
     myLL.addToHead('three');
 
     console.log(myLL.removeTail());
+
+## Node Search
+
+    LinkedList.prototype.search = function(searchValue){
+      var currentNode = this.head;
+      while(currentNode){
+         if(currentNode.value == searchValue) return currentNode;
+         currentNode = currentNode.next;
+      }
+      return null;
+    };
+    var myLL = new LinkedList();
+
+    myLL.addToHead('one');
+    myLL.addToHead('two');
+    myLL.addToHead('three');
+    myLL.addToTail('four');
+    console.log(myLL.search('one'));
