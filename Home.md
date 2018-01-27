@@ -73,4 +73,21 @@ Linked List only has to know about head and tail.
     };
 If Linked List is empty point head and tail to the new Node. If isnt empty set old Node as next property. And prev will always be `null` because we are adding first element in Linked List.
 
+## Using Add To Head
+    var ll = new LinkedList();
 
+    ll.addToHead(100);
+    ll.addToHead(200);
+    ll.addToHead(300);
+
+    console.log(ll);
+
+## Add To Tail
+
+    LinkedList.prototype.addToTail = function(value){
+      var newNode = new Node(value, null, this.tail);
+      if(this.tail) this.tail.next = newNode;
+      else this.head = newNode;
+      this.tail = newNode;
+    };
+Oposite of `addToHead()` method.
