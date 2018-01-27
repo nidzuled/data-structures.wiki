@@ -44,3 +44,33 @@ There are two types:
 The linked list as whole only needs to know about two node `head node` and `tail node`
 
 Example Node JS Object with 3 properties {value: 7, next: nextNode, prev: prevNode}
+
+## Linked List and Node Constructor Functions
+
+    function LinkedList(){
+      this.head = null;
+      this.tail = null;
+    }
+Linked List only has to know about head and tail.
+
+    function Node(value, next, prev){
+      this.value = value;
+      this.next = next;
+      this.prev = prev;
+    }
+3 properties for Node to function.
+
+    var node1 = new Node(100, 'node2', null);
+    console.log(node1);
+
+## Add To Head
+
+    LinkedList.prototype.addToHead = function(value){
+      var newNode = new Node(value, this.head, null);
+      if (this.head) this.head.prev = newNode;
+      else this.tail = newNode;
+      this.head = newNode;
+    };
+If Linked List is empty point head and tail to the new Node. If isnt empty set old Node as next property. And prev will always be `null` because we are adding first element in Linked List.
+
+
