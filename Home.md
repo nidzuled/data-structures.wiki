@@ -101,3 +101,25 @@ Oposite of `addToHead()` method.
     myLL.addToTail(30);
     myLL.addToHead(100);
     console.log(myLL.tail.prev.prev.prev);
+
+## Remove Head
+
+    LinkedList.prototype.removeHead = function(){
+      if(!this.head) return null;
+      var val = this.head.value;
+      this.head = this.head.next;
+      if(this.head) this.head.prev = null;
+      else this.tail = null;
+  
+      return val;
+};
+
+    var myLL = new LinkedList();
+
+    myLL.addToHead(1000);
+    myLL.addToHead(2000);
+    myLL.addToTail(3000);
+
+    console.log(myLL);
+
+console.log(myLL.removeHead());
