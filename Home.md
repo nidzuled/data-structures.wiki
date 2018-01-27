@@ -235,3 +235,14 @@ What this means is Big O inform us of how the much slower algorithm will run if 
      }
      return -1;
     }
+
+## Linked List Wrap-Up
+
+Linked List have Constant time or O(1) for:
+-Adding/removing head
+-Adding/removing tail
+
+Searching through Linked List could be done with Liner time complexity O(n).
+
+### Memory Management Benefits:
+** Data doesn't have to be stored together
