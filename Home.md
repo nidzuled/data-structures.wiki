@@ -246,3 +246,26 @@ Searching through Linked List could be done with Liner time complexity O(n).
 
 ### Memory Management Benefits:
 ** Data doesn't have to be stored together
+
+# Binary Search Trees
+
+## What is a Binary Search Tree?
+
+Binary Search Tree is a collection of nodes that are all connected together in a certain way.
+it has to have parent and child(s).
+
+## Recursion - part 1
+
+    // Factorial (!)
+    // 4! = 4 * 3 *2 * 1 = 24
+    // 3! = 3 * 2 * 1 = 6
+
+    function factorial(num){
+  
+      if(num === 1){
+        return num;
+      }else{
+        return num * factorial(num - 1);
+      }
+  
+    }
