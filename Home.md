@@ -254,7 +254,7 @@ Searching through Linked List could be done with Liner time complexity O(n).
 Binary Search Tree is a collection of nodes that are all connected together in a certain way.
 it has to have parent and child(s).
 
-## Recursion - part 1
+## Recursion
 
     // Factorial (!)
     // 4! = 4 * 3 *2 * 1 = 24
@@ -269,3 +269,5 @@ it has to have parent and child(s).
       }
   
     }
+
+## Insert Method
