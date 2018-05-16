@@ -193,3 +193,36 @@ it has to have parent and child(s).
     function log(value){
        console.log(value);
     }
+
+## Breadth First Traversal
+
+    BST.prototype.breadthFirstTraversal = function(iteratorFunc){
+        var queue = [this];
+        while(queue.length){
+            var treeNode = queue.shift();
+            iteratorFunc(treeNode);
+            if (treeNode.left) queue.push(treeNode.left)
+            if (treeNode.right) queue.push(treeNode.right)
+        }
+    };
+
+## Testing Depth First Traversal - Pre-Order
+
+    var bst = new BST(50);
+    bst.insert(30);
+    bst.insert(70);
+    bst.insert(100);
+    bst.insert(60);
+    bst.insert(59);
+    bst.insert(20);
+    bst.insert(45);
+    bst.insert(35);
+    bst.insert(85);
+    bst.insert(105);
+    bst.insert(10);
+
+    bst.breadthFirstTraversal(log);
+    
+    function log(node){
+       console.log(node.value);
+    }
