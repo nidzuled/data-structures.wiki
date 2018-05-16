@@ -292,3 +292,31 @@ it has to have parent and child(s).
     };
 
 var bst = new BST(50);
+
+## Contains Method
+
+BST.prototype.contains = function(value){
+    if(value === this.value) return true;
+    else if (value < this.value){
+       if(!this.left) return false;
+       else return this.left.contains(value)
+    }else if(value > this.value){
+       if(!this.right) return false;
+       else return this.right.contains(value)
+   }
+};
+## Testing contains
+var bst = new BST(50);
+bst.insert(30);
+bst.insert(70);
+bst.insert(100);
+bst.insert(60);
+bst.insert(59);
+bst.insert(20);
+bst.insert(45);
+bst.insert(35);
+bst.insert(85);
+bst.insert(105);
+bst.insert(10);
+
+console.log(bst.contains(50));
