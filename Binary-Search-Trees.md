@@ -42,7 +42,7 @@ it has to have parent and child(s).
       }
     };
 
-var bst = new BST(50);
+    var bst = new BST(50);
 
 ## Contains Method
 
@@ -72,3 +72,13 @@ var bst = new BST(50);
     bst.insert(10);
 
     console.log(bst.contains(50));
+
+## Depth First Traversal - In-Order
+
+    BST.prototype.depthFirstTraversal = function(iteratorFunc){
+        if(this.left) this.left.depthFirstTraversal(iteratorFunc)
+        iteratorFunc(this.value)
+        if(this.right) this.right.depthFirstTraversal(iteratorFunc)
+
+
+    };
